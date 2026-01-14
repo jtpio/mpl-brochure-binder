@@ -108,7 +108,7 @@ Matplotlib can also plot two-dimensional data as in this example of land surface
 
 ```python
 dat = np.genfromtxt('data/MOD_LSTD_E_2021-08-29_gs_720x360.CSV', delimiter=',')
-dat = np.where(dat<1000, dat, np.NaN)
+dat = np.where(dat<1000, dat, np.nan)
 dat = dat[::-1, :]
 lon = np.arange(-180.0, 180.1, 0.5)
 lat = np.arange(-90.0, 90.1, 0.5)

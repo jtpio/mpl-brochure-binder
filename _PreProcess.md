@@ -82,10 +82,10 @@ for d, t in zip(date, time):
     datetime += [np.datetime64(st)] 
 datetime = np.asarray(datetime)
 temp = data[:, 9]
-temperature = np.where(temp>-1000, temp, np.NaN)
+temperature = np.where(temp>-1000, temp, np.nan)
 
 solar = data[:, 13]
-solar = np.where(solar>-1000, solar, np.NaN)
+solar = np.where(solar>-1000, solar, np.nan)
 
 
 fig, (ax0, ax1) = plt.subplots(2, 1, sharex=True, constrained_layout=True)
@@ -135,7 +135,7 @@ a = 10
 
 ```python
 dat = np.genfromtxt('data/MOD_LSTD_E_2021-08-29_gs_720x360.CSV', delimiter=',')
-dat = np.where(dat<1000, dat, np.NaN)
+dat = np.where(dat<1000, dat, np.nan)
 dat = dat[::-1, :]
 lon = np.arange(0, 360, 0.5)
 lat = np.arange(-90, 90, 0.5)
